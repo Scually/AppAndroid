@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "79917559440",
+    "project_id": "app1reloj",
+    "storage_bucket": "app1reloj.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:79917559440:android:0f0f81691bccde911f3215",
+        "android_client_info": {
+          "package_name": "com.example.reloj1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAa2hqK6BIvTwYpeVTqvbhL8qv2ZoJMN4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
