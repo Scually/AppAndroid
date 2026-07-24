@@ -4,29 +4,32 @@
     android:layout_height="match_parent"
     android:orientation="vertical"
     android:padding="32dp"
-    android:gravity="center">
+    android:gravity="center"
+    android:background="#F5F5F5">
 
-    <EditText
-        android:id="@+id/cajaTexto"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="Escribe tu mensaje aquí"
-        android:inputType="text" />
-
-    <Button
-        android:id="@+id/botonMover"
+    <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="20dp"
-        android:text="Pasar Texto" />
+        android:text="Monitor de Sensores"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#3F51B5"
+        android:layout_marginBottom="40dp"/>
+
+    <ImageView
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_marginBottom="30dp"
+        android:src="@android:drawable/ic_menu_compass" />
 
     <TextView
         android:id="@+id/etiquetaTexto"
-        android:layout_width="wrap_content"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="30dp"
-        android:textSize="20sp"
+        android:textSize="22sp"
         android:textStyle="bold"
-        android:text="El texto aparecerá aquí" />
+        android:textColor="#333333"
+        android:textAlignment="center"
+        android:text="Esperando datos del reloj..." />
 
 </LinearLayout>
